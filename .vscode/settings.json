@@ -22,13 +22,21 @@
     "build-a-file-processor": true,
     "build-a-family-movie-watchlist-api": true,
     "build-a-random-joke-app": true,
+<<<<<<< Updated upstream
     "build-a-personal-profile-app": false,
+=======
+    "build-a-personal-profile-app": true,
+>>>>>>> Stashed changes
     "build-a-submission-form": true,
     "build-a-data-sanitizer": true,
     "build-a-weather-service-api": true,
     "build-a-bank-api": true,
     "build-a-resource-monitor": true,
+<<<<<<< Updated upstream
     "build-a-chat-app": true,
+=======
+    "build-a-chat-app": false,
+>>>>>>> Stashed changes
     "build-jwt-protected-routes": true
   },
   "chat.disableAIFeatures": true,
@@ -42,7 +50,11 @@
       "open": true,
       "showLoader": true,
       "timeout": 4000,
+<<<<<<< Updated upstream
       "url": "https://literate-enigma-4j4q665545xwfqqv4-8080.app.github.dev"
+=======
+      "url": "https://organic-potato-r497wwqq9q6v25wr5-8080.app.github.dev"
+>>>>>>> Stashed changes
     }
   ],
   "terminal.integrated.defaultProfile.linux": "bash",
